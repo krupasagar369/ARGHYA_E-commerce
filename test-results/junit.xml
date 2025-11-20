@@ -1,0 +1,760 @@
+<testsuites id="" name="" tests="47" failures="47" skipped="0" errors="0" time="28.500881">
+<testsuite name="arghya-flows.spec.ts" timestamp="2025-11-20T05:44:56.723Z" hostname="chromium" tests="5" failures="5" skipped="0" time="0.101" errors="0">
+<testcase name="Product Browsing E2E › browse to products page and display product list" classname="arghya-flows.spec.ts" time="0.015">
+<failure message="arghya-flows.spec.ts:10:7 browse to products page and display product list" type="FAILURE">
+<![CDATA[  [chromium] › arghya-flows.spec.ts:10:7 › Product Browsing E2E › browse to products page and display product list 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Product Browsing E2E › search products by name" classname="arghya-flows.spec.ts" time="0.016">
+<failure message="arghya-flows.spec.ts:18:7 search products by name" type="FAILURE">
+<![CDATA[  [chromium] › arghya-flows.spec.ts:18:7 › Product Browsing E2E › search products by name ──────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Product Browsing E2E › filter products by category" classname="arghya-flows.spec.ts" time="0.018">
+<failure message="arghya-flows.spec.ts:32:7 filter products by category" type="FAILURE">
+<![CDATA[  [chromium] › arghya-flows.spec.ts:32:7 › Product Browsing E2E › filter products by category ──────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Product Browsing E2E › display product details modal" classname="arghya-flows.spec.ts" time="0.022">
+<failure message="arghya-flows.spec.ts:42:7 display product details modal" type="FAILURE">
+<![CDATA[  [chromium] › arghya-flows.spec.ts:42:7 › Product Browsing E2E › display product details modal ────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Product Browsing E2E › sort products by price" classname="arghya-flows.spec.ts" time="0.03">
+<failure message="arghya-flows.spec.ts:52:7 sort products by price" type="FAILURE">
+<![CDATA[  [chromium] › arghya-flows.spec.ts:52:7 › Product Browsing E2E › sort products by price ───────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="patterns.spec.ts" timestamp="2025-11-20T05:44:56.723Z" hostname="chromium" tests="10" failures="10" skipped="0" time="0.169" errors="0">
+<testcase name="Advanced E2E Patterns › should search products using page object" classname="patterns.spec.ts" time="0.017">
+<failure message="patterns.spec.ts:231:3 should search products using page object" type="FAILURE">
+<![CDATA[  [chromium] › patterns.spec.ts:231:3 › Advanced E2E Patterns › should search products using page object 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Advanced E2E Patterns › should complete shopping workflow" classname="patterns.spec.ts" time="0.015">
+<failure message="patterns.spec.ts:245:7 should complete shopping workflow" type="FAILURE">
+<![CDATA[  [chromium] › patterns.spec.ts:245:7 › Advanced E2E Patterns › should complete shopping workflow ──
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Advanced E2E Patterns › should run parallel API calls" classname="patterns.spec.ts" time="0.017">
+<failure message="patterns.spec.ts:274:7 should run parallel API calls" type="FAILURE">
+<![CDATA[  [chromium] › patterns.spec.ts:274:7 › Advanced E2E Patterns › should run parallel API calls ──────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Advanced E2E Patterns › should track state changes" classname="patterns.spec.ts" time="0.014">
+<failure message="patterns.spec.ts:291:3 should track state changes" type="FAILURE">
+<![CDATA[  [chromium] › patterns.spec.ts:291:3 › Advanced E2E Patterns › should track state changes ─────────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Advanced E2E Patterns › should handle and recover from errors" classname="patterns.spec.ts" time="0.024">
+<failure message="patterns.spec.ts:309:3 should handle and recover from errors" type="FAILURE">
+<![CDATA[  [chromium] › patterns.spec.ts:309:3 › Advanced E2E Patterns › should handle and recover from errors 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Advanced E2E Patterns › should match visual snapshot" classname="patterns.spec.ts" time="0.023">
+<failure message="patterns.spec.ts:326:3 should match visual snapshot" type="FAILURE">
+<![CDATA[  [chromium] › patterns.spec.ts:326:3 › Advanced E2E Patterns › should match visual snapshot ───────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Advanced E2E Patterns › should load products page within time limit" classname="patterns.spec.ts" time="0.014">
+<failure message="patterns.spec.ts:339:3 should load products page within time limit" type="FAILURE">
+<![CDATA[  [chromium] › patterns.spec.ts:339:3 › Advanced E2E Patterns › should load products page within time limit 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Advanced E2E Patterns › should have accessible navigation" classname="patterns.spec.ts" time="0.014">
+<failure message="patterns.spec.ts:356:3 should have accessible navigation" type="FAILURE">
+<![CDATA[  [chromium] › patterns.spec.ts:356:3 › Advanced E2E Patterns › should have accessible navigation ──
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Advanced E2E Patterns › should handle mobile touch interactions" classname="patterns.spec.ts" time="0.014">
+<failure message="patterns.spec.ts:381:3 should handle mobile touch interactions" type="FAILURE">
+<![CDATA[  [chromium] › patterns.spec.ts:381:3 › Advanced E2E Patterns › should handle mobile touch interactions 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="Advanced E2E Patterns › should handle infinite scroll" classname="patterns.spec.ts" time="0.017">
+<failure message="patterns.spec.ts:401:3 should handle infinite scroll" type="FAILURE">
+<![CDATA[  [chromium] › patterns.spec.ts:401:3 › Advanced E2E Patterns › should handle infinite scroll ──────
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="user-flows.spec.ts" timestamp="2025-11-20T05:44:56.723Z" hostname="chromium" tests="32" failures="32" skipped="0" time="0.57" errors="0">
+<testcase name="E2E - Product Browsing and Shopping Cart › should display product listing page with all elements" classname="user-flows.spec.ts" time="0.017">
+<failure message="user-flows.spec.ts:13:7 should display product listing page with all elements" type="FAILURE">
+<![CDATA[  [chromium] › user-flows.spec.ts:13:7 › E2E - Product Browsing and Shopping Cart › should display product listing page with all elements 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="E2E - Product Browsing and Shopping Cart › should search for products" classname="user-flows.spec.ts" time="0.015">
+<failure message="user-flows.spec.ts:25:7 should search for products" type="FAILURE">
+<![CDATA[  [chromium] › user-flows.spec.ts:25:7 › E2E - Product Browsing and Shopping Cart › should search for products 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="E2E - Product Browsing and Shopping Cart › should filter by category" classname="user-flows.spec.ts" time="0.016">
+<failure message="user-flows.spec.ts:40:7 should filter by category" type="FAILURE">
+<![CDATA[  [chromium] › user-flows.spec.ts:40:7 › E2E - Product Browsing and Shopping Cart › should filter by category 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="E2E - Product Browsing and Shopping Cart › should add product to cart" classname="user-flows.spec.ts" time="0.019">
+<failure message="user-flows.spec.ts:51:7 should add product to cart" type="FAILURE">
+<![CDATA[  [chromium] › user-flows.spec.ts:51:7 › E2E - Product Browsing and Shopping Cart › should add product to cart 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="E2E - Product Browsing and Shopping Cart › should add multiple products to cart" classname="user-flows.spec.ts" time="0.016">
+<failure message="user-flows.spec.ts:64:7 should add multiple products to cart" type="FAILURE">
+<![CDATA[  [chromium] › user-flows.spec.ts:64:7 › E2E - Product Browsing and Shopping Cart › should add multiple products to cart 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="E2E - Product Browsing and Shopping Cart › should navigate to cart page" classname="user-flows.spec.ts" time="0.027">
+<failure message="user-flows.spec.ts:81:7 should navigate to cart page" type="FAILURE">
+<![CDATA[  [chromium] › user-flows.spec.ts:81:7 › E2E - Product Browsing and Shopping Cart › should navigate to cart page 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="E2E - Product Browsing and Shopping Cart › should update cart item quantity" classname="user-flows.spec.ts" time="0.022">
+<failure message="user-flows.spec.ts:94:7 should update cart item quantity" type="FAILURE">
+<![CDATA[  [chromium] › user-flows.spec.ts:94:7 › E2E - Product Browsing and Shopping Cart › should update cart item quantity 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="E2E - Product Browsing and Shopping Cart › should remove item from cart" classname="user-flows.spec.ts" time="0.021">
+<failure message="user-flows.spec.ts:109:7 should remove item from cart" type="FAILURE">
+<![CDATA[  [chromium] › user-flows.spec.ts:109:7 › E2E - Product Browsing and Shopping Cart › should remove item from cart 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="E2E - Product Browsing and Shopping Cart › should show correct cart totals" classname="user-flows.spec.ts" time="0.036">
+<failure message="user-flows.spec.ts:125:7 should show correct cart totals" type="FAILURE">
+<![CDATA[  [chromium] › user-flows.spec.ts:125:7 › E2E - Product Browsing and Shopping Cart › should show correct cart totals 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="E2E - Product Browsing and Shopping Cart › should proceed to checkout" classname="user-flows.spec.ts" time="0.011">
+<failure message="user-flows.spec.ts:136:7 should proceed to checkout" type="FAILURE">
+<![CDATA[  [chromium] › user-flows.spec.ts:136:7 › E2E - Product Browsing and Shopping Cart › should proceed to checkout 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="E2E - Authentication Flow › should navigate to login page" classname="user-flows.spec.ts" time="0.012">
+<failure message="user-flows.spec.ts:154:7 should navigate to login page" type="FAILURE">
+<![CDATA[  [chromium] › user-flows.spec.ts:154:7 › E2E - Authentication Flow › should navigate to login page 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="E2E - Authentication Flow › should show validation errors on empty form submission" classname="user-flows.spec.ts" time="0.012">
+<failure message="user-flows.spec.ts:162:7 should show validation errors on empty form submission" type="FAILURE">
+<![CDATA[  [chromium] › user-flows.spec.ts:162:7 › E2E - Authentication Flow › should show validation errors on empty form submission 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="E2E - Authentication Flow › should show error for invalid email" classname="user-flows.spec.ts" time="0.011">
+<failure message="user-flows.spec.ts:173:7 should show error for invalid email" type="FAILURE">
+<![CDATA[  [chromium] › user-flows.spec.ts:173:7 › E2E - Authentication Flow › should show error for invalid email 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="E2E - Authentication Flow › should show error for short password" classname="user-flows.spec.ts" time="0.013">
+<failure message="user-flows.spec.ts:184:7 should show error for short password" type="FAILURE">
+<![CDATA[  [chromium] › user-flows.spec.ts:184:7 › E2E - Authentication Flow › should show error for short password 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="E2E - Authentication Flow › should successfully login with valid credentials" classname="user-flows.spec.ts" time="0.018">
+<failure message="user-flows.spec.ts:196:7 should successfully login with valid credentials" type="FAILURE">
+<![CDATA[  [chromium] › user-flows.spec.ts:196:7 › E2E - Authentication Flow › should successfully login with valid credentials 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="E2E - Authentication Flow › should display loading state during login" classname="user-flows.spec.ts" time="0.013">
+<failure message="user-flows.spec.ts:210:7 should display loading state during login" type="FAILURE">
+<![CDATA[  [chromium] › user-flows.spec.ts:210:7 › E2E - Authentication Flow › should display loading state during login 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="E2E - Authentication Flow › should navigate to registration page" classname="user-flows.spec.ts" time="0.014">
+<failure message="user-flows.spec.ts:227:7 should navigate to registration page" type="FAILURE">
+<![CDATA[  [chromium] › user-flows.spec.ts:227:7 › E2E - Authentication Flow › should navigate to registration page 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="E2E - Admin Dashboard and Product Management › should access admin dashboard" classname="user-flows.spec.ts" time="0.025">
+<failure message="user-flows.spec.ts:260:7 should access admin dashboard" type="FAILURE">
+<![CDATA[  [chromium] › user-flows.spec.ts:260:7 › E2E - Admin Dashboard and Product Management › should access admin dashboard 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="E2E - Admin Dashboard and Product Management › should navigate to products management" classname="user-flows.spec.ts" time="0.023">
+<failure message="user-flows.spec.ts:268:7 should navigate to products management" type="FAILURE">
+<![CDATA[  [chromium] › user-flows.spec.ts:268:7 › E2E - Admin Dashboard and Product Management › should navigate to products management 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="E2E - Admin Dashboard and Product Management › should display products list in admin panel" classname="user-flows.spec.ts" time="0.031">
+<failure message="user-flows.spec.ts:279:7 should display products list in admin panel" type="FAILURE">
+<![CDATA[  [chromium] › user-flows.spec.ts:279:7 › E2E - Admin Dashboard and Product Management › should display products list in admin panel 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="E2E - Admin Dashboard and Product Management › should add new product" classname="user-flows.spec.ts" time="0.023">
+<failure message="user-flows.spec.ts:289:7 should add new product" type="FAILURE">
+<![CDATA[  [chromium] › user-flows.spec.ts:289:7 › E2E - Admin Dashboard and Product Management › should add new product 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="E2E - Admin Dashboard and Product Management › should edit product" classname="user-flows.spec.ts" time="0.016">
+<failure message="user-flows.spec.ts:307:7 should edit product" type="FAILURE">
+<![CDATA[  [chromium] › user-flows.spec.ts:307:7 › E2E - Admin Dashboard and Product Management › should edit product 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="E2E - Admin Dashboard and Product Management › should upload carousel image" classname="user-flows.spec.ts" time="0.026">
+<failure message="user-flows.spec.ts:324:7 should upload carousel image" type="FAILURE">
+<![CDATA[  [chromium] › user-flows.spec.ts:324:7 › E2E - Admin Dashboard and Product Management › should upload carousel image 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="E2E - Protected Routes and Access Control › should redirect to login when accessing admin without auth" classname="user-flows.spec.ts" time="0.02">
+<failure message="user-flows.spec.ts:348:7 should redirect to login when accessing admin without auth" type="FAILURE">
+<![CDATA[  [chromium] › user-flows.spec.ts:348:7 › E2E - Protected Routes and Access Control › should redirect to login when accessing admin without auth 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="E2E - Protected Routes and Access Control › should redirect to login when accessing user dashboard without auth" classname="user-flows.spec.ts" time="0.023">
+<failure message="user-flows.spec.ts:359:7 should redirect to login when accessing user dashboard without auth" type="FAILURE">
+<![CDATA[  [chromium] › user-flows.spec.ts:359:7 › E2E - Protected Routes and Access Control › should redirect to login when accessing user dashboard without auth 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="E2E - Protected Routes and Access Control › should redirect to access denied when user tries to access admin" classname="user-flows.spec.ts" time="0.016">
+<failure message="user-flows.spec.ts:367:7 should redirect to access denied when user tries to access admin" type="FAILURE">
+<![CDATA[  [chromium] › user-flows.spec.ts:367:7 › E2E - Protected Routes and Access Control › should redirect to access denied when user tries to access admin 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="E2E - Mobile Responsiveness › should display mobile-optimized layout on smartphone" classname="user-flows.spec.ts" time="0.019">
+<failure message="user-flows.spec.ts:396:7 should display mobile-optimized layout on smartphone" type="FAILURE">
+<![CDATA[  [chromium] › user-flows.spec.ts:396:7 › E2E - Mobile Responsiveness › should display mobile-optimized layout on smartphone 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="E2E - Mobile Responsiveness › should display tablet layout on tablet device" classname="user-flows.spec.ts" time="0.012">
+<failure message="user-flows.spec.ts:418:7 should display tablet layout on tablet device" type="FAILURE">
+<![CDATA[  [chromium] › user-flows.spec.ts:418:7 › E2E - Mobile Responsiveness › should display tablet layout on tablet device 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="E2E - Mobile Responsiveness › should display desktop layout on large screen" classname="user-flows.spec.ts" time="0.011">
+<failure message="user-flows.spec.ts:433:7 should display desktop layout on large screen" type="FAILURE">
+<![CDATA[  [chromium] › user-flows.spec.ts:433:7 › E2E - Mobile Responsiveness › should display desktop layout on large screen 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="E2E - Site Navigation › should navigate through main pages" classname="user-flows.spec.ts" time="0.011">
+<failure message="user-flows.spec.ts:459:7 should navigate through main pages" type="FAILURE">
+<![CDATA[  [chromium] › user-flows.spec.ts:459:7 › E2E - Site Navigation › should navigate through main pages 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="E2E - Site Navigation › should display footer with links" classname="user-flows.spec.ts" time="0.01">
+<failure message="user-flows.spec.ts:477:7 should display footer with links" type="FAILURE">
+<![CDATA[  [chromium] › user-flows.spec.ts:477:7 › E2E - Site Navigation › should display footer with links ─
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+<testcase name="E2E - Site Navigation › should display header with navigation" classname="user-flows.spec.ts" time="0.011">
+<failure message="user-flows.spec.ts:488:7 should display header with navigation" type="FAILURE">
+<![CDATA[  [chromium] › user-flows.spec.ts:488:7 › E2E - Site Navigation › should display header with navigation 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\pkrup\AppData\Local\ms-playwright\chromium_headless_shell-1194\chrome-win\headless_shell.exe
+    ╔═════════════════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright Test or Playwright was just installed or updated. ║
+    ║ Please run the following command to download new browsers:              ║
+    ║                                                                         ║
+    ║     npx playwright install                                              ║
+    ║                                                                         ║
+    ║ <3 Playwright Team                                                      ║
+    ╚═════════════════════════════════════════════════════════════════════════╝
+]]>
+</failure>
+</testcase>
+</testsuite>
+</testsuites>

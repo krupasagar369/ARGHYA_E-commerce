@@ -1,0 +1,461 @@
+/**
+ * TAILWIND V4 CSS PATTERNS & BEST PRACTICES REFERENCE
+ * 
+ * This file shows common patterns and examples for Tailwind v4
+ * For actual component implementation, see src/app/globals.css
+ */
+
+/* ============================================================================
+   PROPER TAILWIND V4 @layer STRUCTURE
+   ============================================================================ */
+
+/*
+@layer base {
+  // Base HTML resets and styles
+  * { box-sizing: border-box; }
+  body { font-family: sans-serif; }
+  :root { --brand-color: #F47D31; }
+}
+
+@layer components {
+  // Component classes with standard CSS
+  .btn-primary {
+    background-color: #F47D31;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+    transition: all 0.3s;
+  }
+  
+  .btn-primary:hover {
+    background-color: #f59347;
+  }
+}
+
+@layer utilities {
+  // Custom utility classes
+  .bg-brand-gradient {
+    background: linear-gradient(135deg, #F47D31, #6F1F70);
+  }
+}
+*/
+
+/* ============================================================================
+   PATTERN 1: COMPONENT WITH STANDARD CSS
+   ============================================================================ */
+
+/*
+Component classes in Tailwind v4 use standard CSS (not @apply).
+This is cleaner and more readable.
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #F47D31;
+  color: white;
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: #f59347;
+}
+
+.btn-primary:active {
+  background-color: #e06a1f;
+}
+
+.btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+*/
+
+/* ============================================================================
+   PATTERN 2: CARD COMPONENTS
+   ============================================================================ */
+
+/*
+.card-light {
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  transition: box-shadow 0.3s;
+}
+
+.card-light:hover {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.card-cream {
+  background-color: #E7D9AE;
+  border: 1px solid #d4c6a0;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  transition: box-shadow 0.3s;
+}
+
+.card-cream:hover {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.card-elevated {
+  background-color: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  box-shadow: 0 10px 30px rgba(244, 125, 49, 0.2);
+  transition: all 0.3s;
+}
+
+.card-elevated:hover {
+  box-shadow: 0 20px 40px rgba(244, 125, 49, 0.3);
+}
+*/
+
+/* ============================================================================
+   PATTERN 3: INPUT FIELDS
+   ============================================================================ */
+
+/*
+.input-primary {
+  width: 100%;
+  padding: 0.5rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  font-family: Inter, sans-serif;
+  color: #0A1727;
+  transition: all 0.2s;
+}
+
+.input-primary::placeholder {
+  color: #9ca3af;
+}
+
+.input-primary:focus {
+  outline: none;
+  border: 1px solid #F47D31;
+  box-shadow: 0 0 0 2px rgba(244, 125, 49, 0.1);
+}
+
+.input-primary:disabled {
+  background-color: #f3f4f6;
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+*/
+
+/* ============================================================================
+   PATTERN 4: BADGES
+   ============================================================================ */
+
+/*
+.badge-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff7ed;
+  color: #b45309;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.badge-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #faf5ff;
+  color: #86198f;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+*/
+
+/* ============================================================================
+   PATTERN 5: GRADIENTS
+   ============================================================================ */
+
+/*
+.bg-brand-gradient {
+  background: linear-gradient(135deg, #F47D31 0%, #6F1F70 100%);
+}
+
+.bg-light-gradient {
+  background: linear-gradient(135deg, #FFFFFF 0%, #E7D9AE 50%, #FFFFFF 100%);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #F47D31 0%, #6F1F70 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-gradient-reverse {
+  background: linear-gradient(135deg, #6F1F70 0%, #F47D31 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+*/
+
+/* ============================================================================
+   PATTERN 6: MIXING TAILWIND UTILITIES WITH CUSTOM CSS
+   ============================================================================ */
+
+/*
+You can use Tailwind utility classes in HTML while keeping
+custom CSS in your stylesheet.
+
+HTML:
+<div class="card-light p-6 max-w-md mx-auto">
+  <h2 class="text-2xl font-bold text-accent-500 mb-4">Title</h2>
+  <p class="text-sm text-gray-600 mb-6">Content</p>
+  <button class="btn-primary w-full">Action</button>
+</div>
+
+This combines:
+- .card-light (custom CSS component)
+- .p-6 (Tailwind padding utility)
+- .max-w-md (Tailwind max-width utility)
+- .mx-auto (Tailwind margin utility)
+- .text-2xl (Tailwind font size)
+- .font-bold (Tailwind font weight)
+- .text-accent-500 (Tailwind color - defined in config)
+- .mb-4 (Tailwind margin utility)
+- .text-sm (Tailwind font size)
+- .text-gray-600 (Tailwind gray color)
+- .mb-6 (Tailwind margin utility)
+- .btn-primary (custom CSS component)
+- .w-full (Tailwind width utility)
+*/
+
+/* ============================================================================
+   PATTERN 7: CSS VARIABLES FOR CUSTOM CSS
+   ============================================================================ */
+
+/*
+If you need to reference Tailwind colors in custom CSS, use
+the CSS variables defined in @layer base:
+
+.custom-border {
+  border: 2px solid var(--brand-orange);
+}
+
+.custom-background {
+  background-color: var(--brand-cream);
+}
+
+Available variables:
+--brand-navy: #0A1727
+--brand-orange: #F47D31
+--brand-purple: #6F1F70
+--brand-cream: #E7D9AE
+--brand-gold: #EEBA67
+--brand-white: #FFFFFF
+*/
+
+/* ============================================================================
+   PATTERN 8: RESPONSIVE DESIGN WITH MEDIA QUERIES
+   ============================================================================ */
+
+/*
+@media (max-width: 640px) {
+  .mobile-only {
+    display: block;
+  }
+  
+  .card-light {
+    margin-left: 1rem;
+    margin-right: 1rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .desktop-only {
+    display: flex;
+  }
+  
+  .grid-3col {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+}
+*/
+
+/* ============================================================================
+   REFERENCE: ARGHYA COLOR PALETTE
+   ============================================================================ */
+
+/*
+PRIMARY (Orange):
+- Used for: Main CTAs, buttons, important accents
+- Main color: #F47D31 (primary-500)
+- Hover: #f59347 (primary-600)
+- Active: #e06a1f (primary-700)
+- Light bg: #fff7ed (primary-50)
+- Shades available: 50-900
+
+SECONDARY (Purple):
+- Used for: Secondary actions, alternative CTAs
+- Main color: #6F1F70 (secondary-500)
+- Hover: #7f2a7f (secondary-600)
+- Active: #5f1860 (secondary-700)
+- Shades available: 50-900
+
+ACCENT (Navy):
+- Used for: Text, headers, dark backgrounds
+- Main color: #0A1727 (accent-500)
+- Text color: #0A1727
+- Shades available: 50-900
+
+NEUTRAL (Cream):
+- Used for: Backgrounds, cards, light elements
+- Main color: #E7D9AE (neutral-300)
+- Light: #f9fafb (neutral-50)
+- Shades available: 50-900
+
+BRAND (Custom):
+- brand-navy: #0A1727
+- brand-orange: #F47D31
+- brand-purple: #6F1F70
+- brand-cream: #E7D9AE
+- brand-gold: #EEBA67
+*/
+
+/* ============================================================================
+   REFERENCE: TAILWIND V4 KEY DIFFERENCES FROM V3
+   ============================================================================ */
+
+/*
+TAILWIND V3 (OLD - Don't use anymore):
+  @tailwind base;
+  @tailwind components;
+  @tailwind utilities;
+
+TAILWIND V4 (NEW - Use this):
+  @layer base { ... }
+  @layer components { ... }
+  @layer utilities { ... }
+
+WHY THE CHANGE:
+- v3: Global directives that auto-generate everything
+- v4: Explicit layer structure with better control
+- v4 Requires: @tailwindcss/postcss package
+
+COMPONENT SYNTAX:
+- v3: Used @apply extensively
+- v4: Use standard CSS in @layer components
+  (Much cleaner and more readable)
+
+COLORS:
+- Both: Defined in tailwind.config.js
+- Both: All shades 50-900 auto-generated
+- Both: Used same way in HTML (bg-primary-500, text-secondary-600, etc)
+*/
+
+/* ============================================================================
+   COMMON PATTERNS TO USE
+   ============================================================================ */
+
+/*
+FULL-WIDTH BUTTON:
+<button class="btn-primary w-full">Submit</button>
+
+BUTTON GROUP:
+<div class="flex gap-2">
+  <button class="btn-primary">Save</button>
+  <button class="btn-outline">Cancel</button>
+</div>
+
+FORM INPUT WITH LABEL:
+<div class="mb-6">
+  <label class="block text-sm font-medium text-accent-500 mb-2">
+    Email
+  </label>
+  <input class="input-primary" type="email" />
+</div>
+
+CARD WITH CONTENT:
+<div class="card-light">
+  <h3 class="text-lg font-bold text-accent-500 mb-2">Title</h3>
+  <p class="text-sm text-gray-600">Description</p>
+  <button class="btn-primary mt-4">Action</button>
+</div>
+
+HERO SECTION:
+<section class="bg-brand-gradient py-16 text-white">
+  <div class="max-w-4xl mx-auto px-4">
+    <h1 class="text-4xl font-bold mb-4">Heading</h1>
+    <p class="text-lg mb-6">Description</p>
+    <button class="btn-primary">CTA Button</button>
+  </div>
+</section>
+
+GRID LAYOUT:
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+  <div class="card-light">Item 1</div>
+  <div class="card-light">Item 2</div>
+  <div class="card-light">Item 3</div>
+</div>
+
+BADGE WITH TEXT:
+<span class="badge-primary">New Feature</span>
+<span class="badge-secondary">Coming Soon</span>
+
+GRADIENT TEXT:
+<h1 class="text-gradient text-4xl font-bold">
+  Gradient Heading
+</h1>
+*/
+
+/* ============================================================================
+   IMPLEMENTATION CHECKLIST
+   ============================================================================ */
+
+/*
+When building components:
+
+✓ Use component classes for repeated patterns (.btn-primary, .card-light)
+✓ Use Tailwind utilities for layout (flexbox, grid, spacing)
+✓ Use Tailwind color utilities (bg-primary-500, text-accent-500)
+✓ Use CSS variables for custom CSS (var(--brand-orange))
+✓ Use media queries for responsive behavior
+✓ Use standard CSS, not @apply (v4 best practice)
+✓ Keep components organized in @layer components
+✓ Keep utilities organized in @layer utilities
+✓ Reference tailwind.config.js for available colors
+✓ Test on mobile, tablet, and desktop
+
+Avoid:
+✗ Creating custom button styles (use .btn-primary)
+✗ Creating custom card styles (use .card-light, .card-cream, .card-elevated)
+✗ Using colors not in the palette
+✗ Mixing @apply unnecessarily
+✗ Hardcoding colors instead of using utilities
+*/
+
+/* ============================================================================
+   FOR MORE EXAMPLES, SEE:
+   ============================================================================ */
+
+/*
+- TAILWIND_V4_IMPLEMENTATION_GUIDE.md - Real-world examples
+- QUICK_REFERENCE_CARD.md - Quick lookup guide
+- DOCUMENTATION_INDEX.md - Navigation guide
+- src/app/globals.css - Actual implementation
+- tailwind.config.js - Color configuration
+*/
